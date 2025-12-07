@@ -8,6 +8,8 @@ for (let i = 0; i < 600000; i++) {
   secondArray.push(i);
 }
 
+
+
 console.log("first array", firstArray.length);
 console.log("second array", secondArray.length);
 
